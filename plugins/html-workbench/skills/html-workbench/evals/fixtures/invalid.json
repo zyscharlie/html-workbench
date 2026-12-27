@@ -1,0 +1,16 @@
+{
+  "dataset_id": "bad",
+  "items": [
+    {
+      "id": "a",
+      "score": "NaN"
+    },
+    {
+      "target": "missing id"
+    },
+    {
+      "id": "b",
+      "score": null
+    }
+  ]
+}

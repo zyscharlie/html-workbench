@@ -1,0 +1,112 @@
+{
+  "skill_name": "html-workbench",
+  "evals": [
+    {
+      "id": 1,
+      "name": "ab-blind-review",
+      "prompt": "做一个 34 条样本的 A/B 盲评工作台。原文固定，两版译文随机左右，点一下记录并自动下一条，刷新不能丢，最后能导出 JSON。",
+      "expected_output": "单栏盲评工作台；进度、单条卡片、四个判定；点击即记录；自动保存；导出 JSON。",
+      "assertions": [
+        "打开后两次点击内开始第一条",
+        "单条判定一次点击完成并自动跳转",
+        "刷新后已记录数据仍在",
+        "导出 JSON 带 version 与 exported_at",
+        "A/B 位置随机且隐藏来源名",
+        "390px 无横向溢出，无 console error"
+      ],
+      "files": [
+        "evals/fixtures/ab34.json",
+        "evals/fixtures/expected.json"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "subtitle-proofreading",
+      "prompt": "做一个字幕校对工作台，带波形、片段列表和同步文本。点片段能跳转，改转写自动保存，导出要带时间戳。 WAV 是三秒合成音调，转写字段仅用于验证编辑与定位，不声称是真实语音。另用 1001 片段测试性能。",
+      "expected_output": "音频时间轴工作台；波形、传输控制、片段列表、同步文本；时间戳导出。",
+      "assertions": [
+        "包含波形与播放控制",
+        "点击片段可跳转到对应音频位置",
+        "转写编辑自动保存",
+        "导出包含 start、end、transcript",
+        "超过 1000 片段时使用虚拟滚动或分页"
+      ],
+      "files": [
+        "evals/fixtures/tones.wav",
+        "evals/fixtures/segments.json",
+        "evals/fixtures/segments1001.json",
+        "evals/fixtures/expected.json"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "annotation-workbench",
+      "prompt": "做一个逐句错误标注工具。左边列表，中间原文和译文，右边选错误类型和严重度。要能搜索、筛选、撤销，刷新恢复。",
+      "expected_output": "三栏标注工作台；列表、工作区、判定面板；状态标记；草稿恢复；快捷键。",
+      "assertions": [
+        "三栏各自滚动，页面不整体滚动",
+        "点选错误类型即写入当前条",
+        "列表状态不只靠颜色区分",
+        "刷新后草稿与标注恢复",
+        "支持撤销与 Ctrl+S 导出",
+        "定位某条不超过两次点击"
+      ],
+      "files": [
+        "evals/fixtures/annotation34.json",
+        "evals/fixtures/expected.json"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "target-only-multi-dimension",
+      "prompt": "使用附件候选文本，做接收者盲评，只显示每条第一个匿名候选；风格为 F/B/C/N，自然度为 0/1，全部必填后才跳转；不显示源文、模型或中间统计。",
+      "expected_output": "单候选多维盲评，稳定 ID，正确恢复与导出。",
+      "assertions": [
+        "源文不显示",
+        "0 有效",
+        "两个维度完成才推进",
+        "刷新恢复",
+        "导出候选 ID"
+      ],
+      "files": [
+        "evals/fixtures/ab34.json"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "import-and-recovery",
+      "prompt": "制作结构化数据复核台，测试空、单条、重复 ID、大数据和非法输入；支持导出全量检查点与安全导入。",
+      "expected_output": "验证与预览、错误恢复、分页/虚拟滚动。",
+      "assertions": [
+        "拒绝重复 ID",
+        "无效导入不覆盖旧数据",
+        "导出全量不受筛选影响",
+        "存储失败有恢复路径"
+      ],
+      "files": [
+        "evals/fixtures/empty.json",
+        "evals/fixtures/one.json",
+        "evals/fixtures/duplicate.json",
+        "evals/fixtures/large10000.json",
+        "evals/fixtures/invalid.json"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "personal-audio-view",
+      "prompt": "给两位字幕校对员做工作台。个人可以移动面板并把默认播放速度调到 1.5 倍，导出严格沿用输入字段。允许导入同事的布局，离线也能工作。",
+      "expected_output": "每位用户视图独立，业务结果一致，倍速实际生效，支持恢复和拒绝非法设置。",
+      "assertions": [
+        "拖动与键盘移位均可用，取消不改任务",
+        "刷新后播放器与选择器都是 1.5，字号和时间戳不变",
+        "非法视图或禁用必填操作被拒绝",
+        "相同校对结果的业务导出无视图字段",
+        "离线可完成工作，无模型时不伪造聊天"
+      ],
+      "files": [
+        "evals/fixtures/tones.wav",
+        "evals/fixtures/segments.json"
+      ]
+    }
+  ]
+}

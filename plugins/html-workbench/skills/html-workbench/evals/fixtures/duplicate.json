@@ -1,0 +1,33 @@
+{
+  "dataset_id": "bad",
+  "items": [
+    {
+      "id": "001",
+      "source": "中文 😀 é العربية English 123",
+      "candidates": [
+        {
+          "id": "001-x",
+          "text": "Test sentence 1: preserve the meaning."
+        },
+        {
+          "id": "001-y",
+          "text": "Test sentence 1: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "001",
+      "source": "中文 😀 é العربية English 123",
+      "candidates": [
+        {
+          "id": "001-x",
+          "text": "Test sentence 1: preserve the meaning."
+        },
+        {
+          "id": "001-y",
+          "text": "Test sentence 1: change the meaning."
+        }
+      ]
+    }
+  ]
+}

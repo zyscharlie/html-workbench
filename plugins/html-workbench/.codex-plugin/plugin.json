@@ -1,0 +1,44 @@
+{
+  "name": "html-workbench",
+  "version": "2.2.0",
+  "description": "Turn repetitive tasks into personal, offline HTML tools. Review translations, annotate recordings or clean up data with keyboard shortcuts, saved progress and a layout you can change without changing the export.",
+  "author": {
+    "name": "zyscharlie",
+    "url": "https://github.com/zyscharlie"
+  },
+  "homepage": "https://github.com/zyscharlie/html-workbench",
+  "repository": "https://github.com/zyscharlie/html-workbench",
+  "keywords": [
+    "review",
+    "offline",
+    "annotation",
+    "translation",
+    "data cleanup",
+    "HTML"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "HTML Workbench",
+    "shortDescription": "Build personal review tools",
+    "longDescription": "Describe a task you keep repeating and get a browser tool built around it. Compare translations side by side, correct transcripts against audio, or review rows flagged in a CSV. Keep your place, undo a decision and export in the format your workflow expects. For trusted offline pages, an optional local launcher can suggest shortcuts from repeated actions. You decide what changes. The launcher requires Node.js and Playwright Chromium. The standalone HTML works without it.",
+    "developerName": "zyscharlie",
+    "category": "Productivity",
+    "capabilities": [
+      "Create offline HTML workbenches",
+      "Customize layouts",
+      "Validate task exports"
+    ],
+    "websiteURL": "https://github.com/zyscharlie/html-workbench",
+    "supportURL": "https://github.com/zyscharlie/html-workbench/issues",
+    "privacyPolicyURL": "https://github.com/zyscharlie/html-workbench/blob/main/PRIVACY.md",
+    "defaultPrompt": [
+      "Build a side-by-side translation review tool that exports the same row IDs and saves my progress.",
+      "Make a keyboard-friendly audio transcript editor that preserves the original timestamps.",
+      "Help me compare two CSV files and export only the rows I flagged."
+    ],
+    "brandColor": "#0B5E59",
+    "brandColorDark": "#91E5C8",
+    "logo": "./assets/panes.svg",
+    "composerIcon": "./assets/panes.svg"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "html-workbench",
+  "version": "2.2.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node tests/test_core.cjs && node tests/test_view.cjs && node tests/test_advice.cjs",
+    "test:personal": "node tests/test_personal_browser.cjs"
+  }
+}

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field Notes · Translation review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#16332e;font:15px/1.5 system-ui,sans-serif}
+header,main{width:min(1060px,92%);margin:auto}header,nav,footer,.bar,.choices{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header{padding:25px 0 22px;border-bottom:1px solid #cbd4cd}header b{font:600 24px Georgia,serif}
+header span{font-size:13px;color:#4c6662}.grow{flex:1}.mark{background:#145c52;border-radius:10px;width:35px;height:35px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1.6fr;gap:3px;padding:8px}.mark i{background:#97ded2;border-radius:2px}.mark i:first-child{background:white;grid-row:span 2}
+h1{font:normal clamp(32px,4.4vw,48px)/1.18 Georgia,serif;letter-spacing:-.03em;margin:0 0 7px}
+main{padding:40px 0}button{border:1px solid #c6d3ca;background:#fff;color:inherit;border-radius:8px;min-height:44px;padding:9px 15px;font:600 14px system-ui;cursor:pointer}
+button:hover:enabled{border-color:#137266;background:#e4f4ed;color:#103b35}button:disabled{opacity:.5;cursor:auto}button:focus-visible,summary:focus-visible{outline:3px solid #b27321;outline-offset:2px}
+button.primary{background:#135c50;color:white;border-color:#135c50}button.flag{background:#fff5d9;border-color:#e6ce9b;color:#6a4914}
+small,.label{font:600 12px/1.6 system-ui;letter-spacing:.09em;text-transform:uppercase;color:#4a695f}
+#steps{display:grid;grid-template-columns:repeat(8,1fr);gap:7px;margin:22px 0}#steps button{border:0;border-radius:5px;background:#dfe5dc;padding:0;min-width:0;color:#53665f;font-weight:500}
+#steps .accept{background:#c3e4d4;color:#11483e}#steps .revise{background:#fae2ac;color:#614719}
+#steps [aria-current=true]{background:#123f37;color:white;font-weight:bold}
+article{background:white;border:1px solid #d6ded6;border-radius:17px;overflow:hidden;box-shadow:0 7px 19px #304f4406}
+#pair{display:grid;grid-template-columns:1fr 1fr}section{padding:32px}section+section{border-left:1px solid #dfe6df}p{font:normal 27px/1.5 Georgia,serif;margin:18px 0;overflow-wrap:anywhere}#translation{font:normal 24px/1.65 system-ui,sans-serif}
+#pair.stack{grid-template-columns:1fr}#pair.stack section+section{border:0;border-top:1px solid #dfe6df}
+footer{border-top:1px solid #e4eae4;padding:19px 26px;background:#fbfcf9}
+kbd{border:1px solid currentColor;border-radius:4px;margin-left:12px;padding:1px 5px;font:12px system-ui}
+#status,aside{color:#48615c;font-size:14px}aside{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0;align-items:center}
+#prefs{margin-left:auto}summary{cursor:pointer;padding:11px 0}#options{padding:10px 0}#options button{margin:3px}
+@media(max-width:680px){#pair{grid-template-columns:1fr}section{padding:19px}section+section{border:0;border-top:1px solid #dfe6df}header{padding:13px 0}header span{display:none}p,#translation{font-size:21px;margin:7px 0}main{padding:24px 0}#steps{gap:4px;margin:15px 0}footer{padding:13px}.choices{width:100%}.choices button{flex:1;padding:9px 6px}kbd{margin-left:5px}#prefs{margin-left:0}.bar{gap:2px}#layout{display:none}}
+</style>
+<header><div class="mark" aria-hidden="true"><i></i><i></i><i></i></div><b>Field Notes</b><span> / &nbsp; Translation review</span><div class="grow"></div><button id="export" data-wb-use="export">Export JSON ↓</button></header>
+<main>
+<div class="bar"><div class="grow"><h1>Station announcements</h1><div id="progress" aria-live="polite"></div></div>
+<button id="layout" data-wb-use="compare">Stack vertically</button></div>
+<nav id="steps" aria-label="Review queue"></nav>
+<article>
+<div id="pair"><section><div class="label">Source &nbsp; · &nbsp; English</div><p id="source"></p></section>
+<section><div class="label">Translation &nbsp; · &nbsp; 简体中文</div><p id="translation" lang="zh-Hans"></p></section></div>
+<footer><div id="status" aria-live="polite"></div><div class="grow"></div><div class="choices">
+<button id="undo" data-wb-use="undo">Undo <kbd>Z</kbd></button><button class="flag" id="revise" data-wb-use="complete">Revise <kbd>R</kbd></button><button class="primary" id="accept" data-wb-use="complete">Accept <kbd>A</kbd></button></div></footer>
+</article>
+<aside><span id="saved"></span><div class="grow"></div><details id="prefs"><summary data-wb-use="openSettings">Review options</summary><div id="options"><button id="reset">Start over</button><div hidden data-wb-advice></div></div></details></aside>
+<small>Sample set · 8 fictional announcements</small>
+</main>
+<script>
+const rows=[
+ ['The last train to the airport leaves from platform four at half past nine.','前往机场的末班列车将于九点半从四号站台发车。'],
+ ['Please keep the aisles clear of luggage.','请将行李放在过道上。'],
+ ['The next train will stop at every station.','下一班列车为各站停车列车。'],
+ ['Change here for the museum and the river ferry.','前往博物馆和渡轮码头的乘客请在本站换乘。'],
+ ['The north exit is closed until Friday.','南出口将关闭至周五。'],
+ ['Hold on to the handrail while the train is moving.','列车运行时请握紧扶手。'],
+ ['A replacement bus is waiting outside the east entrance.','接驳巴士正在东入口外等候。'],
+ ['Tickets for tomorrow are valid after 10 a.m.','明天的车票在上午十点前有效。']
+]
+const el=id=>document.getElementById(id), key='field-notes-rail-v1', blank=()=>({pos:0,decisions:rows.map(()=>null)})
+let work=blank(), historyList=[], stacked=false, stored=false
+try{
+  const old=JSON.parse(localStorage.getItem(key))
+  if(old && Number.isInteger(old.pos)&&rows[old.pos]&&Array.isArray(old.decisions)&&old.decisions.length===rows.length&&old.decisions.every(d=>['accept','revise',null].includes(d)))work=old
+  stacked=localStorage.getItem(key+'-stack')==='yes'
+  stored=Boolean(old)
+}catch{}
+function layout(){
+ el('pair').classList.toggle('stack',stacked)
+ el('layout').textContent=stacked?'Side by side':'Stack vertically'
+}
+el('layout').onclick=()=>{stacked=!stacked;layout();try{localStorage.setItem(key+'-stack',stacked?'yes':'no')}catch{}}
+function draw(save=true){
+ if(save)try{localStorage.setItem(key,JSON.stringify(work));stored=true}catch{stored=false}
+ el('saved').textContent=stored?'Progress saved in this browser':save?'Storage unavailable. Export before closing.':'Choose Accept or Revise to advance'
+ const n=work.decisions.filter(Boolean).length
+ el('progress').textContent=n+' of '+rows.length+' reviewed   ·   '+work.decisions.filter(d=>d==='revise').length+' for revision'
+ el('source').textContent=rows[work.pos][0];el('translation').textContent=rows[work.pos][1]
+ el('status').textContent='Line '+(work.pos+1)+'   ·   '+({accept:'Accepted',revise:'Needs revision',null:'Awaiting review'})[work.decisions[work.pos]]+(n===rows.length?'   ·   Complete':'')
+ el('undo').disabled=!historyList.length
+ rows.forEach((_,i)=>{
+  const btn=el('steps').children[i],d=work.decisions[i]
+  btn.className=d||'';btn.textContent=(d==='accept'?'✓ ':d==='revise'?'! ':'')+(i+1)
+  btn.setAttribute('aria-current',String(i===work.pos))
+  btn.setAttribute('aria-label','Line '+(i+1)+', '+(d||'unreviewed'))
+ })
+}
+rows.forEach((_,i)=>{
+ const b=document.createElement('button');b.dataset.wbUse='jump'
+ b.onclick=()=>{work.pos=i;draw()};el('steps').append(b)
+})
+for(const d of ['accept','revise'])el(d).onclick=()=>{
+ historyList.push(structuredClone(work));work.decisions[work.pos]=d
+ for(let i=1;i<=rows.length;i++){let next=(work.pos+i)%rows.length;if(!work.decisions[next]){work.pos=next;break}}
+ draw()
+}
+el('undo').onclick=()=>{if(historyList.length){work=historyList.pop();draw()}}
+el('reset').onclick=()=>{if(confirm('Clear all decisions for this sample?')){historyList.push(work);work=blank();draw()}}
+el('export').onclick=()=>{
+ const items=work.decisions.map((decision,i)=>({id:'rail-'+(i+1),decision}))
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,items},null,2)],{type:'application/json'}))
+ a.download='rail-review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+addEventListener('keydown',e=>{
+ if(e.repeat||e.isComposing||e.metaKey||e.ctrlKey||e.altKey)return
+ const id=({a:'accept',r:'revise',z:'undo'})[e.key.toLowerCase()]
+ if(id){e.preventDefault();el(id).click()}
+})
+layout();draw(false)
+</script></html>

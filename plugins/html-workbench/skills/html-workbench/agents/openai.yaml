@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML Workbench"
+  short_description: "Build personal tools for review and annotation"
+  default_prompt: "Use $html-workbench to build an offline review tool with keyboard controls, saved progress and JSON export."

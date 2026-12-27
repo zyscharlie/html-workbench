@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');const c=require('../assets/core.js');
+assert.equal(JSON.parse(c.safeJSON({x:'</script><img onerror=x>'})).x,'</script><img onerror=x>');assert(!c.safeJSON({x:'</script>'}).includes('<'));
+assert.throws(()=>c.indexRows([{id:'1'},{id:'1'}]));assert.equal(c.indexRows([{id:'01'}]).get('01').id,'01');
+assert(c.isComplete({score:0,ok:false},{score:Number.isInteger,ok:v=>typeof v==='boolean'}));assert(!c.isComplete({score:null},{score:Number.isInteger}));
+const data=new Map();const storage={setItem:(k,v)=>data.set(k,v),getItem:k=>data.get(k)??null,removeItem:k=>data.delete(k)};assert(c.probeStorage(storage).ok);assert(!c.probeStorage({setItem(){throw Error('quota')}}).ok);
+const identity={dataset_id:'d',schema_version:1};const key=c.storageKey('tool','project','d','user','1');let store=c.checkpointStore(storage,key,identity);assert(store.load().ok);const state={...identity,scope:'full',items:[{id:'a',score:0}]};assert(store.save(state).ok);assert.deepEqual(c.checkpointStore(storage,key,identity).load().value,state);storage.setItem(key,'{}');assert(!store.save(state).ok);
+assert.deepEqual(c.validateCheckpoint(state,identity,new Set(['a']),x=>x.score===0),state);assert.throws(()=>c.validateCheckpoint({...state,scope:'filtered'},identity,new Set(['a']),()=>true));assert.throws(()=>c.validateCheckpoint({...state,dataset_id:'other'},identity,new Set(['a']),()=>true));assert.throws(()=>c.validateCheckpoint({...state,items:[]},identity,new Set(['a']),()=>true));
+const h=c.history({a:0});h.commit({a:1});assert.equal(h.undo().a,0);assert.equal(h.redo().a,1);h.undo();h.commit({a:2});assert.equal(h.redo().a,2);
+assert.equal(c.csvCell('=SUM(1,2)'),`"'=SUM(1,2)"`);assert.equal(c.csvCell(-1),'"-1"');assert.equal(c.csvCell('a"b'),'"a""b"');assert(c.isEditing({isComposing:true}));
+console.log('PASS core helper tests (not full application tests)');

@@ -1,0 +1,46 @@
+{
+  "name": "dsh-html-workbench",
+  "version": "2.2.0",
+  "description": "Turn repetitive tasks into personal, offline HTML tools. Review translations, annotate recordings or clean up data with keyboard shortcuts, saved progress and a layout you can change without changing the export.",
+  "author": "zyscharlie",
+  "homepage": "https://github.com/zyscharlie/html-workbench",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zyscharlie/html-workbench.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "codex",
+    "agent-skills",
+    "html-workbench",
+    "annotation",
+    "productivity"
+  ],
+  "type": "module",
+  "main": "dsh.mjs",
+  "files": [
+    "dsh.mjs",
+    "cordis.patch.yml",
+    "plugins/html-workbench/skills/html-workbench/SKILL.md",
+    "plugins/html-workbench/skills/html-workbench/assets",
+    "plugins/html-workbench/skills/html-workbench/profiles",
+    "plugins/html-workbench/skills/html-workbench/references",
+    "plugins/html-workbench/skills/html-workbench/scripts",
+    "plugins/html-workbench/skills/html-workbench/package.json",
+    "plugins/html-workbench/assets/panes.svg"
+  ],
+  "engines": {
+    "node": ">=22.13",
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node checks/check.mjs && npm --prefix plugins/html-workbench/skills/html-workbench test",
+    "packaging": "python3 -B checks/build.py"
+  }
+}

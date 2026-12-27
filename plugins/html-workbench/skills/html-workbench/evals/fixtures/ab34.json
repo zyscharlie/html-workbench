@@ -1,0 +1,481 @@
+{
+  "dataset_id": "synthetic-ab34-v1",
+  "items": [
+    {
+      "id": "001",
+      "source": "中文 😀 é العربية English 123",
+      "candidates": [
+        {
+          "id": "001-x",
+          "text": "Test sentence 1: preserve the meaning."
+        },
+        {
+          "id": "001-y",
+          "text": "Test sentence 1: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "source": "Literal <script>not code</script> & \"quotes\"",
+      "candidates": [
+        {
+          "id": "002-x",
+          "text": "Test sentence 2: preserve the meaning."
+        },
+        {
+          "id": "002-y",
+          "text": "Test sentence 2: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "source": "=SUM(1,2)",
+      "candidates": [
+        {
+          "id": "003-x",
+          "text": "Test sentence 3: preserve the meaning."
+        },
+        {
+          "id": "003-y",
+          "text": "Test sentence 3: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "source": "很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。很长的句子。",
+      "candidates": [
+        {
+          "id": "004-x",
+          "text": "Test sentence 4: preserve the meaning."
+        },
+        {
+          "id": "004-y",
+          "text": "Test sentence 4: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "source": "测试句 5：保留原义。",
+      "candidates": [
+        {
+          "id": "005-x",
+          "text": "Test sentence 5: preserve the meaning."
+        },
+        {
+          "id": "005-y",
+          "text": "Test sentence 5: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "source": "测试句 6：保留原义。",
+      "candidates": [
+        {
+          "id": "006-x",
+          "text": "Test sentence 6: preserve the meaning."
+        },
+        {
+          "id": "006-y",
+          "text": "Test sentence 6: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "source": "测试句 7：保留原义。",
+      "candidates": [
+        {
+          "id": "007-x",
+          "text": "Test sentence 7: preserve the meaning."
+        },
+        {
+          "id": "007-y",
+          "text": "Test sentence 7: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "source": "测试句 8：保留原义。",
+      "candidates": [
+        {
+          "id": "008-x",
+          "text": "Test sentence 8: preserve the meaning."
+        },
+        {
+          "id": "008-y",
+          "text": "Test sentence 8: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "source": "测试句 9：保留原义。",
+      "candidates": [
+        {
+          "id": "009-x",
+          "text": "Test sentence 9: preserve the meaning."
+        },
+        {
+          "id": "009-y",
+          "text": "Test sentence 9: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "source": "测试句 10：保留原义。",
+      "candidates": [
+        {
+          "id": "010-x",
+          "text": "Test sentence 10: preserve the meaning."
+        },
+        {
+          "id": "010-y",
+          "text": "Test sentence 10: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "011",
+      "source": "测试句 11：保留原义。",
+      "candidates": [
+        {
+          "id": "011-x",
+          "text": "Test sentence 11: preserve the meaning."
+        },
+        {
+          "id": "011-y",
+          "text": "Test sentence 11: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "012",
+      "source": "测试句 12：保留原义。",
+      "candidates": [
+        {
+          "id": "012-x",
+          "text": "Test sentence 12: preserve the meaning."
+        },
+        {
+          "id": "012-y",
+          "text": "Test sentence 12: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "013",
+      "source": "测试句 13：保留原义。",
+      "candidates": [
+        {
+          "id": "013-x",
+          "text": "Test sentence 13: preserve the meaning."
+        },
+        {
+          "id": "013-y",
+          "text": "Test sentence 13: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "014",
+      "source": "测试句 14：保留原义。",
+      "candidates": [
+        {
+          "id": "014-x",
+          "text": "Test sentence 14: preserve the meaning."
+        },
+        {
+          "id": "014-y",
+          "text": "Test sentence 14: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "015",
+      "source": "测试句 15：保留原义。",
+      "candidates": [
+        {
+          "id": "015-x",
+          "text": "Test sentence 15: preserve the meaning."
+        },
+        {
+          "id": "015-y",
+          "text": "Test sentence 15: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "016",
+      "source": "测试句 16：保留原义。",
+      "candidates": [
+        {
+          "id": "016-x",
+          "text": "Test sentence 16: preserve the meaning."
+        },
+        {
+          "id": "016-y",
+          "text": "Test sentence 16: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "017",
+      "source": "测试句 17：保留原义。",
+      "candidates": [
+        {
+          "id": "017-x",
+          "text": "Test sentence 17: preserve the meaning."
+        },
+        {
+          "id": "017-y",
+          "text": "Test sentence 17: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "018",
+      "source": "测试句 18：保留原义。",
+      "candidates": [
+        {
+          "id": "018-x",
+          "text": "Test sentence 18: preserve the meaning."
+        },
+        {
+          "id": "018-y",
+          "text": "Test sentence 18: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "019",
+      "source": "测试句 19：保留原义。",
+      "candidates": [
+        {
+          "id": "019-x",
+          "text": "Test sentence 19: preserve the meaning."
+        },
+        {
+          "id": "019-y",
+          "text": "Test sentence 19: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "020",
+      "source": "测试句 20：保留原义。",
+      "candidates": [
+        {
+          "id": "020-x",
+          "text": "Test sentence 20: preserve the meaning."
+        },
+        {
+          "id": "020-y",
+          "text": "Test sentence 20: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "021",
+      "source": "测试句 21：保留原义。",
+      "candidates": [
+        {
+          "id": "021-x",
+          "text": "Test sentence 21: preserve the meaning."
+        },
+        {
+          "id": "021-y",
+          "text": "Test sentence 21: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "022",
+      "source": "测试句 22：保留原义。",
+      "candidates": [
+        {
+          "id": "022-x",
+          "text": "Test sentence 22: preserve the meaning."
+        },
+        {
+          "id": "022-y",
+          "text": "Test sentence 22: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "023",
+      "source": "测试句 23：保留原义。",
+      "candidates": [
+        {
+          "id": "023-x",
+          "text": "Test sentence 23: preserve the meaning."
+        },
+        {
+          "id": "023-y",
+          "text": "Test sentence 23: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "024",
+      "source": "测试句 24：保留原义。",
+      "candidates": [
+        {
+          "id": "024-x",
+          "text": "Test sentence 24: preserve the meaning."
+        },
+        {
+          "id": "024-y",
+          "text": "Test sentence 24: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "025",
+      "source": "测试句 25：保留原义。",
+      "candidates": [
+        {
+          "id": "025-x",
+          "text": "Test sentence 25: preserve the meaning."
+        },
+        {
+          "id": "025-y",
+          "text": "Test sentence 25: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "026",
+      "source": "测试句 26：保留原义。",
+      "candidates": [
+        {
+          "id": "026-x",
+          "text": "Test sentence 26: preserve the meaning."
+        },
+        {
+          "id": "026-y",
+          "text": "Test sentence 26: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "027",
+      "source": "测试句 27：保留原义。",
+      "candidates": [
+        {
+          "id": "027-x",
+          "text": "Test sentence 27: preserve the meaning."
+        },
+        {
+          "id": "027-y",
+          "text": "Test sentence 27: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "028",
+      "source": "测试句 28：保留原义。",
+      "candidates": [
+        {
+          "id": "028-x",
+          "text": "Test sentence 28: preserve the meaning."
+        },
+        {
+          "id": "028-y",
+          "text": "Test sentence 28: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "029",
+      "source": "测试句 29：保留原义。",
+      "candidates": [
+        {
+          "id": "029-x",
+          "text": "Test sentence 29: preserve the meaning."
+        },
+        {
+          "id": "029-y",
+          "text": "Test sentence 29: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "030",
+      "source": "测试句 30：保留原义。",
+      "candidates": [
+        {
+          "id": "030-x",
+          "text": "Test sentence 30: preserve the meaning."
+        },
+        {
+          "id": "030-y",
+          "text": "Test sentence 30: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "031",
+      "source": "测试句 31：保留原义。",
+      "candidates": [
+        {
+          "id": "031-x",
+          "text": "Test sentence 31: preserve the meaning."
+        },
+        {
+          "id": "031-y",
+          "text": "Test sentence 31: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "032",
+      "source": "测试句 32：保留原义。",
+      "candidates": [
+        {
+          "id": "032-x",
+          "text": "Test sentence 32: preserve the meaning."
+        },
+        {
+          "id": "032-y",
+          "text": "Test sentence 32: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "033",
+      "source": "测试句 33：保留原义。",
+      "candidates": [
+        {
+          "id": "033-x",
+          "text": "Test sentence 33: preserve the meaning."
+        },
+        {
+          "id": "033-y",
+          "text": "Test sentence 33: change the meaning."
+        }
+      ]
+    },
+    {
+      "id": "034",
+      "source": "测试句 34：保留原义。",
+      "candidates": [
+        {
+          "id": "034-x",
+          "text": "Test sentence 34: preserve the meaning."
+        },
+        {
+          "id": "034-y",
+          "text": "Test sentence 34: change the meaning."
+        }
+      ]
+    }
+  ]
+}

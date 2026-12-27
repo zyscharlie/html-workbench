@@ -1,0 +1,26 @@
+{
+  "dataset_id": "synthetic-audio-v1",
+  "audio_id": "tones",
+  "asset": "tones.wav",
+  "unit": "seconds",
+  "items": [
+    {
+      "id": "s0",
+      "start": 0,
+      "end": 1,
+      "transcript": "合成占位标签 1（非真实语音）"
+    },
+    {
+      "id": "s1",
+      "start": 1,
+      "end": 2,
+      "transcript": "合成占位标签 2（非真实语音）"
+    },
+    {
+      "id": "s2",
+      "start": 2,
+      "end": 3,
+      "transcript": "合成占位标签 3（非真实语音）"
+    }
+  ]
+}

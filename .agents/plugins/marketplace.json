@@ -1,0 +1,20 @@
+{
+  "name": "html-workbench-tools",
+  "interface": {
+    "displayName": "HTML Workbench"
+  },
+  "plugins": [
+    {
+      "name": "html-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/html-workbench"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

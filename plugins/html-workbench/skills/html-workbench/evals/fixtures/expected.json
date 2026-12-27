@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "ab34_count": 34,
+  "empty_count": 0,
+  "large10000_count": 10000,
+  "duplicate": "reject",
+  "invalid": "reject for applicable schema",
+  "annotation34_count": 34,
+  "audio_duration_seconds": 3,
+  "segment_count": 3,
+  "large_segment_count": 1001,
+  "judgment_zero_and_false_are_valid": true
+}
