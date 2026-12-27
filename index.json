@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "title": "HTML Workbench",
+  "plugins": [
+    {
+      "name": "dsh-html-workbench",
+      "title": {
+        "en": "HTML Workbench",
+        "zh": "HTML 个人工作台"
+      },
+      "description": {
+        "en": "Turn repetitive tasks into personal, offline HTML tools. Review translations, annotate recordings or clean up data with keyboard shortcuts, saved progress and a layout you can change without changing the export.",
+        "zh": "把重复的校对、标注和数据清洗做成离线工具。用快捷键处理任务，随时调整布局，保持导出格式不变。"
+      },
+      "author": "zyscharlie",
+      "homepage": "https://github.com/zyscharlie/html-workbench",
+      "repository": {
+        "url": "https://github.com/zyscharlie/html-workbench"
+      },
+      "icon": "plugins/html-workbench/assets/panes.svg",
+      "versions": [
+        {
+          "version": "2.2.0",
+          "publishTimestamp": 1798346737,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/zyscharlie/html-workbench",
+            "commit": "fa8cf7f506e02ee2864b037207e3559c741dfd97"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
